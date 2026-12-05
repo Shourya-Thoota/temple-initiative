@@ -997,7 +997,7 @@ describe("/sponsor page", () => {
       "href",
       expect.stringContaining("/temples")
     );
-    expect(screen.getByText(/pansophy llc/i)).toBeTruthy();
+    expect(screen.getByText(/sponsorship program is governed by New York law/i)).toBeTruthy();
     expect(screen.getByText(/not tax-deductible/i)).toBeTruthy();
     expect(screen.getByText(/non-refundable/i)).toBeTruthy();
     expect(screen.getByText(/no public deliveries recorded yet/i)).toBeTruthy();
@@ -1050,6 +1050,6 @@ describe("/sponsor page", () => {
     render(node);
     expect(screen.getByText(/ledger is temporarily unavailable/i)).toBeTruthy();
     expect(screen.getByRole("status")).toBeTruthy();
-    expect(screen.getByText(/pansophy llc/i)).toBeTruthy();
+    expect(screen.getByText(/sponsorship program is governed by New York law/i)).toBeTruthy();
   });
 });

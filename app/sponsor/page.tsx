@@ -60,7 +60,7 @@ export default async function SponsorPage({
         </h2>
         <ul className="mt-3 list-disc space-y-2 pl-5">
           <li>
-            Temple Initiative is operated by <strong>Pansophy LLC</strong> under New York law.
+            The sponsorship program is governed by New York law.
           </li>
           <li>
             Contributions support vegan sugar purchases and deliveries for participating temples

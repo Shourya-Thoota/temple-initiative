@@ -49,7 +49,7 @@ export default async function SponsorSuccessPage({
         </Link>
       </div>
       <p className="mt-6 break-words text-sm leading-relaxed text-[#6B5E4F]">
-        Contributions support Temple Initiative&apos;s vegan-sugar work (operated by Pansophy LLC)
+        Contributions support Temple Initiative&apos;s vegan-sugar work
         and are not tax-deductible charitable donations. Sponsorships are non-refundable except
         for billing errors — <Link href="/contact" className="underline">contact us</Link> if
         something looks wrong. Sponsorship tiers show provisional launch amounts (subject to
