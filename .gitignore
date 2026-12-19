@@ -1,0 +1,16 @@
+node_modules
+.next
+out
+dist
+.env
+.env.local
+.env.*.local
+*.log
+coverage
+test-results
+playwright-report
+.DS_Store
+tsconfig.tsbuildinfo
+/freebuff-sites-build/
+/.open-next/
+/.wrangler/

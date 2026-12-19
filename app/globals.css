@@ -1,0 +1,151 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --cream: #f5f0e8;
+  --charcoal: #2d2d2d;
+  --terracotta: #e8865a;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--cream);
+  color: var(--charcoal);
+  font-family: Calibri, "Segoe UI", system-ui, -apple-system, sans-serif;
+}
+
+h1, h2, h3, h4 {
+  font-family: Georgia, "Times New Roman", serif;
+  text-wrap: balance;
+}
+
+section[id] {
+  scroll-margin-top: 5.5rem;
+}
+
+:focus-visible {
+  outline: 3px solid #9c4a26;
+  outline-offset: 2px;
+  border-radius: 4px;
+}
+
+.skip-link {
+  position: absolute;
+  left: -9999px;
+  top: auto;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+}
+.skip-link:focus {
+  left: 1rem;
+  top: 1rem;
+  width: auto;
+  height: auto;
+  z-index: 100;
+  background: #fff;
+  color: #2d2d2d;
+  padding: 0.75rem 1rem;
+  border-radius: 0.5rem;
+  border: 2px solid #9c4a26;
+}
+
+.source-link {
+  font-size: 0.85em;
+  font-weight: 600;
+  color: #9c4a26;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  white-space: nowrap;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* Keep tap targets comfortable and prevent sideways scrolling on small screens. */
+button,
+a {
+  min-height: auto;
+}
+
+nav a,
+main a,
+main button {
+  min-height: 24px;
+}
+
+html,
+body {
+  overflow-x: clip;
+}
+
+img,
+svg {
+  max-width: 100%;
+}
+
+@media print {
+  header,
+  footer,
+  .no-print,
+  .skip-link {
+    display: none !important;
+  }
+
+  html,
+  body {
+    overflow: visible;
+  }
+
+  body {
+    background: #fff;
+  }
+
+  body.min-h-screen {
+    min-height: auto;
+  }
+
+  main {
+    padding: 0 !important;
+  }
+
+  .poster-page {
+    max-width: none;
+    padding: 0;
+  }
+
+  .poster-sheet {
+    border: none;
+    border-radius: 0;
+    padding: 0;
+  }
+
+  .poster-sheet .poster-record,
+  .poster-sheet .poster-guide {
+    break-inside: avoid;
+  }
+
+  .poster-sheet .poster-qr svg {
+    width: 104px !important;
+    height: 104px !important;
+  }
+
+  a {
+    text-decoration: none;
+    color: inherit;
+  }
+
+  @page {
+    size: auto;
+    margin: 14mm;
+  }
+}
